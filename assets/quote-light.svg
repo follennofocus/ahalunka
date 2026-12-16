@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="0 0 840 200" role="img" aria-label="Quotes I like">
+<style>
+  .k { font: 500 11px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; letter-spacing: 2px; fill: #656D76; }
+  .q { font: 400 21px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1F2328; }
+  .who { font: 500 11px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; letter-spacing: 2px; fill: #FF8C00; }
+  .it { opacity: 0; animation: show 35s infinite; }
+  .on { opacity: 0; animation: show 35s infinite; }
+  .dot { animation: pulse 1.8s ease-in-out infinite; }
+  @keyframes show { 0% { opacity: 0; transform: translateY(6px) } 2.40% { opacity: 1; transform: none }
+                     17.60% { opacity: 1; transform: none } 20.00% { opacity: 0; transform: translateY(-6px) } 100% { opacity: 0 } }
+  @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .2 } }
+</style>
+<rect x="0.5" y="0.5" width="839" height="199" rx="14" fill="#FFFFFF" stroke="#D0D7DE"/>
+<circle class="dot" cx="46" cy="40" r="4" fill="#FF8C00"/>
+<text class="k" x="58" y="44">QUOTE OF THE VISIT</text>
+<g class="it" style="animation-delay:0s"><text class="q" x="420" y="88" text-anchor="middle">“It is not important to be better than someone else,</text><text class="q" x="420" y="116" text-anchor="middle">but to be better than yesterday.”</text><text class="who" x="420" y="148" text-anchor="middle">— JIGORO KANO</text></g><g class="it" style="animation-delay:7s"><text class="q" x="420" y="100" text-anchor="middle">“Fall seven times, stand up eight.”</text><text class="who" x="420" y="148" text-anchor="middle">— JAPANESE PROVERB</text></g><g class="it" style="animation-delay:14s"><text class="q" x="420" y="100" text-anchor="middle">“The journey of a thousand miles begins with one step.”</text><text class="who" x="420" y="148" text-anchor="middle">— LAO TZU</text></g><g class="it" style="animation-delay:21s"><text class="q" x="420" y="100" text-anchor="middle">“Well done is better than well said.”</text><text class="who" x="420" y="148" text-anchor="middle">— BENJAMIN FRANKLIN</text></g><g class="it" style="animation-delay:28s"><text class="q" x="420" y="100" text-anchor="middle">“Life is either a daring adventure or nothing.”</text><text class="who" x="420" y="148" text-anchor="middle">— HELEN KELLER</text></g>
+<circle cx="388" cy="176" r="3" fill="#D0D7DE"/><circle class="on" style="animation-delay:0s" cx="388" cy="176" r="3" fill="#FF8C00"/><circle cx="404" cy="176" r="3" fill="#D0D7DE"/><circle class="on" style="animation-delay:7s" cx="404" cy="176" r="3" fill="#FF8C00"/><circle cx="420" cy="176" r="3" fill="#D0D7DE"/><circle class="on" style="animation-delay:14s" cx="420" cy="176" r="3" fill="#FF8C00"/><circle cx="436" cy="176" r="3" fill="#D0D7DE"/><circle class="on" style="animation-delay:21s" cx="436" cy="176" r="3" fill="#FF8C00"/><circle cx="452" cy="176" r="3" fill="#D0D7DE"/><circle class="on" style="animation-delay:28s" cx="452" cy="176" r="3" fill="#FF8C00"/>
+</svg>
