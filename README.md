@@ -68,6 +68,8 @@ I'm a student from Ukraine. Most of my week is split between the judo mat, games
   </picture>
 </a>
 
+<img src="assets/line-back.svg" width="100%" alt="" />
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/setup-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/setup-light.svg" />
