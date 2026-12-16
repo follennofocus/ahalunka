@@ -17,6 +17,14 @@ I'm a student from Ukraine. Most of my week is split between the judo mat, games
 </p>
 
 <p align="center">
+  <a href="https://www.instagram.com/follennofocus/"><img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.tiktok.com/@follennofocus"><img src="https://img.shields.io/badge/TikTok-161B22?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://www.tiktok.com/@qyisaxx"><img src="https://img.shields.io/badge/TikTok_·_Gaming-161B22?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok (gaming and streams)" /></a>
+  <a href="https://www.twitch.tv/follennofocus"><img src="https://img.shields.io/badge/Twitch-161B22?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" /></a>
+  <a href="https://x.com/follennofocus"><img src="https://img.shields.io/badge/X-161B22?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/card-light.svg" />
@@ -24,13 +32,6 @@ I'm a student from Ukraine. Most of my week is split between the judo mat, games
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://www.instagram.com/follennofocus/"><img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.tiktok.com/@follennofocus"><img src="https://img.shields.io/badge/TikTok-161B22?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
-  <a href="https://www.tiktok.com/@qyisaxx"><img src="https://img.shields.io/badge/TikTok_·_Gaming-161B22?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok (gaming and streams)" /></a>
-  <a href="https://www.twitch.tv/follennofocus"><img src="https://img.shields.io/badge/Twitch-161B22?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" /></a>
-  <a href="https://x.com/follennofocus"><img src="https://img.shields.io/badge/X-161B22?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-</p>
 
 <img src="assets/line.svg" width="100%" alt="" />
 
