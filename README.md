@@ -1,4 +1,3 @@
-[Uploading README.md…]()
 <p align="center">
   <img src="assets/header.svg" alt="Hey guys 👋" width="100%" />
 </p>
