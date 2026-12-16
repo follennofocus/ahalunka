@@ -76,12 +76,6 @@ I'm a student from Ukraine. Most of my week is split between the judo mat, games
 
 <img src="assets/line.svg" width="100%" alt="" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/travel-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/travel-light.svg" />
-  <img src="assets/travel-dark.svg" alt="13 countries I've been to" width="100%" />
-</picture>
-
 <a href="https://follennofocus.github.io/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/globe-dark.gif" />
