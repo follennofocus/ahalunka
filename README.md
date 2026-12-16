@@ -39,7 +39,7 @@ I'm a student from Ukraine. Most of my week is split between the judo mat, games
 
 <p>
   <a href="https://steamcommunity.com/id/follennofocus/">
-    <img src="https://img.shields.io/badge/Dota_2-2500%2B_hours-FF8C00?style=for-the-badge&logo=dota2&logoColor=white&labelColor=161B22" alt="Dota 2 - 2500+ hours" />
+    <img src="https://img.shields.io/badge/Dota_2-2500%2B_hours-FF8C00?style=for-the-badge&logo=dota2&logoColor=white&labelColor=161B22" alt="Dota 2" />
   </a>
   <img src="https://img.shields.io/badge/CS2-161B22?style=for-the-badge&logo=counterstrike&logoColor=white" alt="CS2" />
   <img src="https://img.shields.io/badge/🌍_GeoGuessr-161B22?style=for-the-badge" alt="GeoGuessr" />
