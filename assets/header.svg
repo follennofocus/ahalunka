@@ -31,7 +31,7 @@
 <rect x="0.5" y="0.5" width="899" height="219" rx="16" fill="none" stroke="#30363D"/>
 <text class="t" x="450" y="100" text-anchor="middle">Hey guys <tspan class="hand">👋</tspan></text>
 <text class="p" style="animation-delay:0s" x="450" y="146" text-anchor="middle">I train <tspan fill="#FF8C00">judo</tspan></text>
-<text class="p" style="animation-delay:3s" x="450" y="146" text-anchor="middle">I edit & film <tspan fill="#FF8C00">videos</tspan></text>
+<text class="p" style="animation-delay:3s" x="450" y="146" text-anchor="middle">I edit and film <tspan fill="#FF8C00">videos</tspan></text>
 <text class="p" style="animation-delay:6s" x="450" y="146" text-anchor="middle">I play <tspan fill="#FF8C00">Games</tspan> a lot</text>
 <text class="p" style="animation-delay:9s" x="450" y="146" text-anchor="middle">I&#8217;ve been to <tspan fill="#FF8C00">13 countries</tspan></text>
 <text class="p" style="animation-delay:12s" x="450" y="146" text-anchor="middle">I love <tspan fill="#FF8C00">niche stuff</tspan></text>
