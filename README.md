@@ -5,7 +5,7 @@
 
 ### 👤 About
 
-I'm a student from Ukraine. Most of my week is split between the judo mat, games, my phone, the camera and a video timeline. I'm also really into tech stuff. I love it so much that I would buy every new gadget and unique piece out there (but it's too expensive for me right now lol). Clothes are another big thing for me, along with a bunch of niche, nice-looking items, from a wallet to a pen and everything like that. They just seem cool to me. These days I live in Canada, and so far I've been to 13 countries.
+I'm a student from Ukraine. Most of my week is split between the judo mat, games, my phone, camera and a video timeline. I'm also really into tech stuff. I love it so much that I would buy every new gadget and unique thing (but it's too expensive for me right now lol). Also, I'm in love with clothes, along with a bunch of niche, nice-looking things, from a wallet to a pen and everything like that. They just seem cool to me. And so far, I've been to 13 countries and I speak 3 languages.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Judo-Orange_Belt-FF8C00?style=flat-square&labelColor=161B22" alt="Judo - Orange Belt" />
